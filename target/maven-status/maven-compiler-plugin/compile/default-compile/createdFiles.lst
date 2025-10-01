@@ -1,0 +1,8 @@
+co\edu\udec\eventoscongresos\model\Trabajo.class
+co\edu\udec\eventoscongresos\services\PresentacionService.class
+co\edu\udec\eventoscongresos\App.class
+co\edu\udec\eventoscongresos\valueobjects\Nombre.class
+co\edu\udec\eventoscongresos\model\Congresista.class
+co\edu\udec\eventoscongresos\domain\model\Nombre.class
+co\edu\udec\eventoscongresos\valueobjects\Correo.class
+co\edu\udec\eventoscongresos\model\Presentacion.class
